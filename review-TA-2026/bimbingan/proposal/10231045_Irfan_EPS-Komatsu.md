@@ -3,12 +3,11 @@
 - **Nama:** Irfan Zaki Riyanto
 - **Judul:** Rancang Bangun Modul Pengelolaan dan Pemantauan Pengadaan pada Sistem E-Procurement Menggunakan Metode Extreme Programming (Studi Kasus: PT Komatsu Remanufacturing Asia)
 - **Bentuk TA:** Ditulis sebagai Prototipe (Bab 3 "Rancangan Prototipe")
-- **File:** `proposal/10231045_Proposal Tugas Akhir_V2.pdf`
 - **Status:** Substansinya salah satu yang paling rapi. Tapi ada isu **bentuk TA** dan **pembagian kerja tim** yang harus dibereskan dulu sebelum Sempro.
 
 ---
 
-## Yang sudah oke 👍
+## Yang sudah oke
 - Latar belakang kuat. Masalahnya jelas (rekap Excel, PO belum tercatat, lama penanganan), didukung wawancara dengan narasumber yang disebut peran dan namanya.
 - Abstrak dan Abstract sudah lengkap dan nyambung dengan isi.
 - KF, KNF, dan user story detail dan konsisten satu sama lain. Use case juga dipecah per area.
@@ -17,7 +16,7 @@
 
 ---
 
-## WAJIB diperbaiki sebelum daftar Sempro 🔴
+## WAJIB diperbaiki sebelum daftar Sempro
 
 ### 1. Bentuk TA: Prototipe atau Proyek?
 Kamu pakai template **Prototipe**, padahal karakter TA-mu lebih pas ke **Proyek** (Panduan 1.4.2):
@@ -54,11 +53,11 @@ Di latar belakang kamu mengutip wawancara dengan Risyal, Anggara, dan Andhika, t
 - Contoh struktur rekap Excel yang sekarang dipakai (boleh disamarkan).
 
 ### 6. Halaman awal hilang
-File dimulai dari Kata Pengantar (hal. 2). **Sampul, pernyataan orisinalitas, pernyataan publikasi, dan lembar persetujuan tidak ada**, padahal tercantum di daftar isi. Nomor halaman di daftar isi juga nggak cocok (Kata Pengantar tertulis hal. 6, aslinya hal. 2).
+File dimulai dari Kata Pengantar (hal. 2). **Sampul, pernyataan orisinalitas, dan pernyataan publikasi tidak ada**, padahal tercantum di daftar isi. Lembar persetujuan tidak perlu dibuat, hapus saja dari daftar isi karena sudah ada di SITASI. Nomor halaman di daftar isi juga nggak cocok (Kata Pengantar tertulis hal. 6, aslinya hal. 2).
 
 ---
 
-## Sebaiknya diperbaiki 🟡
+## Sebaiknya diperbaiki
 
 - **Rumusan masalah 2 / tujuan 2:** "pemeriksaan ketepatan informasi pemantauan" itu diukurnya bagaimana? Definisikan, misalnya: lama penanganan dan jumlah permintaan tertunda dari sistem dibandingkan dengan perhitungan manual pada N data sampel, lalu targetnya 100% sama.
 - **UAT** ada di kerangka, prosedur, dan jadwal, tapi nggak ada di rumusan masalah/tujuan. Masukkan atau sebut eksplisit sebagai pendukung. Tentukan juga **kriteria penerimaan**: siapa responden dan berapa skenarionya.
@@ -68,7 +67,7 @@ File dimulai dari Kata Pengantar (hal. 2). **Sampul, pernyataan orisinalitas, pe
 
 ---
 
-## Minor / kerapian 🟢
+## Minor / kerapian
 - `DAFTAR NOTASI (14 pt, bold)` dan `LAMPIRAN (14 pt, bold)`: hapus keterangan format template. Daftar notasi kosong, isi atau hapus.
 - Daftar isi ≠ isi: daftar isi menulis "2.1.4 Arsitektur Tiga Lapisan" tapi isi "Three-Layer Architecture". Daftar isi "3.3.8 System Testing", isi "3.3.8 Testing". 3.3.9 Release belum masuk daftar isi.
 - Hal. 33 (setelah tabel penelitian terdahulu) kosong.

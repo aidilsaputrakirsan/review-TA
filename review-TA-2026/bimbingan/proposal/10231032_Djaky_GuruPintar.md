@@ -3,12 +3,11 @@
 - **Nama:** Djaky Abbyyu Fauzan Timumum
 - **Judul:** Pengembangan Sistem Informasi Asesmen Berbasis AI Menggunakan Platform GuruPintar di SMPN 5 Balikpapan
 - **Bentuk TA:** Prototipe (Bab 3 "Rancangan Prototipe")
-- **File:** `proposal/10231032_Proposal Tugas Akhir_V2.pdf`
 - **Status:** Belum siap Sempro. Isinya sudah lumayan matang, tapi masih banyak sisa template dan kontribusimu belum kelihatan jelas.
 
 ---
 
-## Yang sudah oke 👍
+## Yang sudah oke
 - Latar belakang runtut dan rujukannya relevan (Kurikulum Merdeka → beban administrasi → AI/OCR → HITL).
 - Tabel penelitian terdahulu (11 paper) bagus. Ada kolom "relevansi" yang benar-benar dibahas, bukan cuma ditempel.
 - Konsep human-in-the-loop konsisten dari Bab 1 sampai Bab 3.
@@ -16,14 +15,14 @@
 
 ---
 
-## WAJIB diperbaiki sebelum daftar Sempro 🔴
+## WAJIB diperbaiki sebelum daftar Sempro
 
 ### 1. Sisa template masih banyak banget
 Penguji bakal langsung kena kesan pertama yang jelek. Bersihkan semua ini:
 - **Hal. 1** – Sampul masih tulisan `Halaman Sampul [Disesuaikan dengan fakultas]`. Pakai template cover dari s.itk.ac.id/cover_ta.
 - **Hal. 2** – Pernyataan orisinalitas: judul masih `[Judul Tugas Akhir dengan format Bold]`, tanggal masih `[tanggal] [bulan] [tahun]`, nama masih dalam kurung siku, dan ada teks `(12 pt, 1,5 spasi)`.
 - **Hal. 3** – Pernyataan publikasi: judul masih titik-titik + instruksi template.
-- **Hal. 5–6** – Lembar pengesahan itu untuk **sidang**, bukan proposal. Hapus aja, atau minimal jangan dibiarkan penuh placeholder.
+- **Hal. 5–6** – Lembar pengesahan: hapus saja, sudah ada di SITASI.
 - **Hal. 7–8** – Kata pengantar masih memuat paragraf instruksi template `(Berisi ucapan syukur ...)`. Tempat, tanggal, dan nama penulis di akhir juga belum ada.
 - **Hal. 9** – Judul abstrak masih dalam `[ ]`. Instruksi `[kata kunci maksimal 5 ...] (12 pt)` masih ada.
 - **Hal. 11** – **Abstract (bahasa Inggris) masih 100% template.** Wajib ditulis.
@@ -58,7 +57,7 @@ Di 3.4 kamu tulis "proses yang diusulkan (to-be) disusun berdasarkan hasil anali
 
 ---
 
-## Sebaiknya diperbaiki 🟡
+## Sebaiknya diperbaiki
 
 - **Data awal di latar belakang masih kabur.** Abstrak bilang "guru menghabiskan waktu lebih lama". Lebih lama dari apa? Berapa jam? Masukkan angka dari wawancara, misalnya jumlah rombel, jumlah siswa, dan perkiraan waktu nulis deskripsi rapor per kelas.
 - **Siapa yang nulis deskripsi rapor?** Wawancara operator (Lampiran 3) bilang *wali kelas* mengisi deskripsi rapor, padahal sistemmu menempatkan *guru mapel* sebagai penyusun deskripsi. Klarifikasi dan samakan.
@@ -71,7 +70,7 @@ Di 3.4 kamu tulis "proses yang diusulkan (to-be) disusun berdasarkan hasil anali
 
 ---
 
-## Minor / kerapian 🟢
+## Minor / kerapian
 - Daftar isi ≠ isi: daftar isi 2.1.5 → 2.1.7 (2.1.6 hilang), dan nomor/judul subbab Bab 2 nggak cocok dengan isi. *Update field* daftar isi.
 - Daftar tabel menyebut "Tabel 2.1 Perbandingan Metode", tapi di isi nggak ada. Yang ada Tabel 2.2 dan 2.3, jadi penomorannya loncat.
 - Daftar gambar belum memuat Gambar 2.2 dan Gambar 3.5.

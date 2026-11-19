@@ -3,12 +3,11 @@
 - **Nama:** Jonathan Cristopher Jetro
 - **Judul:** Rancang Bangun Sistem Informasi Perekaman Medis Digital dan Manajemen Pasien Berbasis Web Menggunakan Metode Prototyping
 - **Bentuk TA:** Prototipe
-- **File:** `proposal/10231047_Proposal Tugas Akhir_V2.pdf`
 - **Status:** Isinya lengkap dan argumennya kuat. Yang perlu dibereskan: kewajiban bentuk Prototipe, instrumen UAT, **perlindungan data pasien di dokumenmu sendiri**, dan lingkup yang gemuk.
 
 ---
 
-## Yang sudah oke 👍
+## Yang sudah oke
 - Latar belakang kuat. Ada dasar regulasi (Permenkes 24/2022, UU PDP 27/2022, UU Kesehatan 17/2023) plus kondisi nyata klinik (double lookup, satu pasien satu spreadsheet).
 - Fishbone di 1.7 bagus. Setiap akar masalah dipetakan ke modul solusi.
 - Tabel penelitian terdahulu (11 paper) sudah ada kolom relevansi/kontribusi, dan sintesis gap-nya ditulis.
@@ -17,7 +16,7 @@
 
 ---
 
-## WAJIB diperbaiki sebelum daftar Sempro 🔴
+## WAJIB diperbaiki sebelum daftar Sempro
 
 ### 1. Data pasien di lampiran dan screenshot
 Kamu sendiri mengutip UU PDP bahwa data kesehatan itu **data pribadi spesifik**. Jadi pastikan:
@@ -41,11 +40,11 @@ Tujuan 4 janji "kriteria keberhasilan yang ditetapkan sebelum pengujian", tapi d
 Latar belakang dan fishbone menjadikan **pemisahan hak akses + audit log** sebagai masalah utama. Tapi Batasan 6 justru mengeluarkan pengujian keamanan. Nggak perlu pentest. Cukup pastikan **skenario Blackbox mencakup uji hak akses**, misalnya: perawat tidak bisa membuka form diagnosis dokter, admin tidak bisa melihat detail anamnesis, dan setiap perubahan tercatat di audit log. Tulis eksplisit di prosedur pengujian.
 
 ### 5. Halaman awal belum ada
-File dimulai dari Kata Pengantar. **Sampul, pernyataan orisinalitas, pernyataan publikasi, dan lembar persetujuan belum ada.** Lengkapi sesuai template.
+File dimulai dari Kata Pengantar. **Sampul, pernyataan orisinalitas, dan pernyataan publikasi belum ada.** Lengkapi sesuai template. Lembar persetujuan tidak perlu dibuat karena sudah ada di SITASI.
 
 ---
 
-## Sebaiknya diperbaiki 🟡
+## Sebaiknya diperbaiki
 
 - **Lingkup gemuk untuk satu orang.** SV 3.0 masih memuat dasbor analitik, laporan 6 kategori (PDF & Excel), impor massal, activity log, dan kirim PDF screening ke email. Tentukan mana yang **wajib** dan mana yang **opsional/kalau waktu cukup**, supaya kalau mepet kamu nggak "gagal" di depan penguji.
 - **Klaim kebaruan** "belum ada Prototyping yang dibagi ke system version kumulatif" itu lemah. Pembagian versi itu praktik standar dari buku teks (Dennis dkk.). Lebih aman tonjolkan kebaruan di **konteks Klinik ITK**: 4 kategori pasien, alur admin → perawat → dokter, migrasi dari spreadsheet, dan kepatuhan RME. Itu juga yang dicari rubrik prototipe ("keunggulan dibanding implementasi yang ada").
@@ -56,7 +55,7 @@ File dimulai dari Kata Pengantar. **Sampul, pernyataan orisinalitas, pernyataan 
 
 ---
 
-## Minor / kerapian 🟢
+## Minor / kerapian
 - Paragraf pembuka Bab 1 masih kalimat template ("Bab 1 Pendahuluan meliputi ..."). Tulis versimu sendiri.
 - Tabel 3.2: kolom "Target Versi" terpotong jadi "Versio n 1.0". Lebarkan kolomnya.
 - Dapus: DOI Aji & Sutarman (2025) terpotong (`https://doi.org/10.46576/djtechno.`). Cek ulang semua DOI dengan klik satu per satu.

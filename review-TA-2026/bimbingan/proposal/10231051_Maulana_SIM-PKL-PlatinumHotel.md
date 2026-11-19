@@ -3,12 +3,11 @@
 - **Nama:** Maulana Malik Ibrahim
 - **Judul:** Rancang Bangun Sistem Informasi Manajemen Praktik Kerja Lapangan Berbasis Web pada Platinum Hotel & Convention Hall Balikpapan
 - **Bentuk TA:** Prototipe (metode PXP)
-- **File:** `proposal/10231051_Proposal Tugas Akhir_V2.pdf`
 - **Status:** Data lapangannya paling kaya di antara proposal-proposal ini. Tapi abstraknya salah kaprah (sudah ditulis seperti TA selesai), dan beberapa rancangan inti belum ada.
 
 ---
 
-## Yang sudah oke 👍
+## Yang sudah oke
 - Masalah mitra jelas dan konkret: 37 peserta aktif, 8 departemen, shift morning–night, kuota, rolling 3 departemen, izin via WA, sertifikat tanpa arsip digital. Lampiran wawancara 5 narasumber juga lengkap.
 - Pemilihan **PXP untuk single developer** dijustifikasi dengan baik, ada tabel perbandingan metodologi.
 - UAT sudah punya skala Likert, rumus, dan tabel interpretasi. Ini lebih lengkap daripada kebanyakan proposal.
@@ -16,7 +15,7 @@
 
 ---
 
-## WAJIB diperbaiki sebelum daftar Sempro 🔴
+## WAJIB diperbaiki sebelum daftar Sempro
 
 ### 1. Abstrak ditulis seolah TA sudah selesai
 Abstrak dan Abstract berbunyi *"Black Box Testing **menunjukkan** seluruh fitur berjalan valid ... UAT ... **memastikan** sistem layak diterima. Penelitian ini **menyimpulkan** bahwa sistem **berhasil dibangun**."*
@@ -38,11 +37,11 @@ Rumusnya sudah ada. Tinggal:
 - Skala Likert-mu (SS–S–CS–KS–TS) nggak punya "Sangat Tidak Setuju". Cek lagi sumber Putri et al. (2026), atau pakai skala 5 poin yang standar.
 
 ### 5. Halaman awal hilang
-File dimulai dari Kata Pengantar. **Sampul, pernyataan orisinalitas, pernyataan publikasi, dan lembar persetujuan** belum ada, padahal "Lembar Persetujuan" tercantum di daftar isi.
+File dimulai dari Kata Pengantar. **Sampul, pernyataan orisinalitas, dan pernyataan publikasi** belum ada. Lengkapi sesuai template. Lembar persetujuan tidak perlu dibuat, hapus saja dari daftar isi karena sudah ada di SITASI.
 
 ---
 
-## Sebaiknya diperbaiki 🟡
+## Sebaiknya diperbaiki
 
 - **Presensi berbasis foto**: jelaskan mekanismenya. Apakah cuma foto, atau ada validasi lokasi (geofence radius hotel) atau waktu shift? Tanpa itu, presensi gampang dicurangi (foto dari rumah), dan penguji hampir pasti nanya. Selain itu, foto wajah termasuk **data pribadi**, dan sebagian peserta (SMK) masih di bawah umur. Tambahkan KNF soal penyimpanan dan akses foto.
 - **KNF-02 dan KNF-03 nggak terukur** ("beberapa detik", "banyak pengguna"). Kasih angka (misal respons < 3 detik untuk 40 pengguna bersamaan), atau hapus kalau memang nggak diuji. Batasanmu sendiri hanya menguji fungsional + UAT.
@@ -54,7 +53,7 @@ File dimulai dari Kata Pengantar. **Sampul, pernyataan orisinalitas, pernyataan 
 
 ---
 
-## Minor / kerapian 🟢
+## Minor / kerapian
 - Paragraf pembuka Bab 1 masih kalimat template ("Bab 1 Pendahuluan meliputi: ... Penjelasannya singkat, lengkap dan dapat dimengerti oleh pembaca").
 - 3.1 judulnya "Garis Besar **Penelitian**". Template prototipe: "Garis Besar **Prototipe**".
 - Tabel 3.10 (jadwal): kata di kolom kegiatan terpotong ("Requirem ents", "Deployme nt"). Lebarkan kolom pertama. Jumlah minggu per bulan juga nggak konsisten (ada 5, ada 4).

@@ -3,12 +3,11 @@
 - **Nama:** Putu Ngurah Semara
 - **Judul:** Prototipe Chatbot Agentic RAG Lokal untuk Layanan Informasi Tugas Akhir, Kerja Praktik, dan Magang
 - **Bentuk TA:** Prototipe (metode PXP)
-- **File:** `proposal/10231075_Proposal TA_V2.pdf`
 - **Status:** **Paling siap** di antara proposal-proposal ini. Struktur lengkap, TKT 5 sudah dibahas, dan tujuan punya indikator keberhasilan. Yang perlu dipertajam: **desain evaluasi** (baseline, jumlah soal, target angka) dan beberapa detail teknis.
 
 ---
 
-## Yang sudah oke 👍
+## Yang sudah oke
 - Latar belakang runtut: dokumen tersebar + panjang + sering berubah → LLM halusinasi → RAG → RAG linier belum bisa pertanyaan kondisional → Agentic RAG. Rujukannya juga baru (2025–2026).
 - **Contoh kondisional diambil langsung dari Panduan TA** (≥120 SKS, tenggat sidang 14–45 minggu), dan sudah saya cek sesuai panduan. Ini bikin kebutuhan tool calling jadi konkret.
 - **TKT 5** sudah disebut eksplisit di latar belakang, batasan, dan abstrak.
@@ -18,7 +17,7 @@
 
 ---
 
-## WAJIB diperbaiki sebelum daftar Sempro 🔴
+## WAJIB diperbaiki sebelum daftar Sempro
 
 ### 1. Baseline pembanding terlalu lemah
 Kriteria tujuan 4: "akurasi lebih tinggi & halusinasi lebih rendah **dibanding LLM tanpa retrieval**". Itu hampir pasti menang, jadi penguji akan bilang "ya jelas lah".
@@ -44,7 +43,7 @@ TKT 5 sudah, tapi **HKI wajib** untuk bentuk Prototipe (Panduan 1.4.3 poin 7) be
 
 ---
 
-## Sebaiknya diperbaiki 🟡
+## Sebaiknya diperbaiki
 
 - **Lingkungan UAT/deploy.** Batasan 2 bilang pengembangan di PC lokal (Threadripper + RTX 3090). Untuk TKT 5 ("lingkungan relevan") dan UAT oleh mahasiswa: mahasiswa akses chatbot-nya dari mana? LAN kampus? Tunneling? Server ITK? Tulis rencana hosting saat UAT dan berapa pengguna bersamaan yang realistis untuk model 9B di satu GPU.
 - **UAT:** sebut jumlah responden mahasiswa. **Administrator cuma 1 dosen**, jadi akui itu sebagai keterbatasan. Tetapkan juga ambang "diterima" (misal rata-rata ≥ 4,0 dari 5).
@@ -55,11 +54,11 @@ TKT 5 sudah, tapi **HKI wajib** untuk bentuk Prototipe (Panduan 1.4.3 poin 7) be
 
 ---
 
-## Minor / kerapian 🟢
+## Minor / kerapian
 - Kata pengantar: "...agar **laporan magang** ini dapat bermanfaat". Salah copy-paste, harusnya "proposal tugas akhir".
 - Halaman sampul dalam (hal. 2): "Fakultas Sains dan Teknologi" kurang kata "**Informasi**".
-- Lembar persetujuan: NIP pembimbing masih kosong.
-- Daftar isi masih ada "(14 pt, bold)" dan mencantumkan Lembar Pengesahan / pernyataan yang tidak ada di dokumen. Sesuaikan.
+- Lembar persetujuan: hapus saja, sudah ada di SITASI.
+- Daftar isi masih ada "(14 pt, bold)" dan mencantumkan pernyataan yang tidak ada di dokumen. Sesuaikan, dan buang Lembar Pengesahan dari daftar isi (sudah ada di SITASI).
 - Sitasi campur: "Saman dkk." dan "Saman et al.", "Santoso et al." Pilih satu (template ITK bahasa Indonesia: "dkk.").
 - Spasi: "(Kuriakose dkk., 2026)dan". Kalimat abstract: "allows administrator acting as administrators".
 

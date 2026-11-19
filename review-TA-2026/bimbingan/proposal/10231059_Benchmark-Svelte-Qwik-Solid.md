@@ -3,12 +3,11 @@
 - **Nama:** *(belum tercantum di dokumen, semua masih placeholder)*
 - **Judul (dari Abstract):** Comparative Analysis of Load and Interaction Performance in Svelte, Qwik, and SolidJS Using Google Lighthouse
 - **Bentuk TA:** Skripsi (eksperimen kuantitatif, ditulis dalam bahasa Inggris)
-- **File:** `proposal/10231059_Undergraduate Thesis_V1.pdf`
 - **Status:** **Substansi Bab 1–3 kuat secara metodologi**, salah satu yang paling "riset" di antara proposal-proposal ini. Tapi dokumennya **belum layak dikumpulkan**: hampir semua bagian non-isi masih template, dan ada tabel kunci yang masih kosong.
 
 ---
 
-## Yang sudah oke 👍
+## Yang sudah oke
 - Gap penelitian jelas dan spesifik: belum ada perbandingan SvelteKit vs Qwik City vs SolidStart yang mengukur **load-phase + post-load interaction** di setup yang sama.
 - Pemahaman teknisnya bagus. Hydration vs resumability dijelaskan dengan benar, termasuk catatan bahwa resumability bisa memindahkan beban ke fase interaksi.
 - Kamu jujur soal batasan: lab interaction latency **bukan** field INP p75. Ini detail yang jarang diperhatikan mahasiswa.
@@ -16,11 +15,11 @@
 
 ---
 
-## WAJIB diperbaiki sebelum daftar Sempro 🔴
+## WAJIB diperbaiki sebelum daftar Sempro
 
 ### 1. Hampir semua bagian non-isi masih template
 - **Sampul**: cuma tulisan "Halaman Sampul".
-- **Lembar persetujuan**: `"JUDUL PROPOSAL TUGAS AKHIR"`, `[Nama Mahasiswa]`, `NIM. [NIM]`, nama pembimbing kosong.
+- **Lembar persetujuan**: hapus saja, sudah ada di SITASI.
 - **Kata pengantar**: 100% template (`[JUDUL TUGAS AKHIR ...]`, `[Nama Prodi]`, "4. dst.").
 - **Abstrak (Indonesia)**: 100% template, judulnya pun belum diisi.
 - **Abstract**: judul sudah ada, tapi **isinya masih teks template** ("Abstract must be in English ..."), dan nama/NIM/supervisor masih placeholder.
@@ -47,7 +46,7 @@ Di 2.9.3 kamu bahas hypothesis testing, tapi di 3.3.9 tertulis "statistical proc
 
 ---
 
-## Sebaiknya diperbaiki 🟡
+## Sebaiknya diperbaiki
 
 - **Judul ≠ isi.** Judul menyebut "Svelte, Qwik, and SolidJS", padahal objek penelitiannya **SvelteKit, Qwik City, SolidStart** (kamu sendiri menegaskan ini di 3.3.3). Samakan judul. Judul juga cuma menyebut "Google Lighthouse", padahal kamu pakai Event Timing API juga.
 - **Versi framework.** Di dapus ada "Solid 2.0 RC (2026)". Kunci versi tiap framework (major.minor) di Table 3.1, dan jelaskan alasan memilih versi itu. Hasil benchmark sangat sensitif terhadap versi.
@@ -58,7 +57,7 @@ Di 2.9.3 kamu bahas hypothesis testing, tapi di 3.3.9 tertulis "statistical proc
 
 ---
 
-## Minor / kerapian 🟢
+## Minor / kerapian
 - **Daftar isi rusak:** judul subbab dobel. 2.2, 2.3, dan 2.4 semuanya "Web Application Rendering Architectures". 2.5, 2.6, dan 2.7 semuanya "Operational Workload Scenarios". 2.2.1 sama dengan 2.1.1. Perbaiki heading di isi, lalu update daftar isi.
 - **Daftar pustaka berantakan.** Banyak entri tanpa nama jurnal/volume/DOI. Contoh:
   - "Equity & Pati (2025) ... A Comparative Analysis with." (terpotong, ada karakter rusak `â•ﬁ`).
@@ -74,7 +73,7 @@ Di 2.9.3 kamu bahas hypothesis testing, tapi di 3.3.9 tertulis "statistical proc
 ---
 
 ## Prioritas kerja
-1. Isi semua bagian template (sampul, persetujuan, kata pengantar, Abstrak, Abstract). Hapus riwayat penulis.
+1. Isi semua bagian template (sampul, kata pengantar, Abstrak, Abstract; lembar persetujuan dihapus). Hapus riwayat penulis.
 2. Isi Table 3.1 (environment) dan Table 3.2 (interaction workflows).
 3. Tetapkan uji statistik, α, H0/H1, dan jumlah run (naikkan dari 5).
 4. Samakan istilah INP vs lab interaction latency, dan samakan judul dengan objek penelitian.
