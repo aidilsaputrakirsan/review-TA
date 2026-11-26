@@ -63,11 +63,13 @@ Skala kesiapan: paling siap (tinggal poles) → revisi sedang → revisi cukup b
 
 ## Penguji
 
-### Seminar Proposal (review 19 Nov 2026)
+### Seminar Proposal
 
 | NIM | Mahasiswa | Topik | Bentuk | Pembimbing | Rekomendasi | Isu utama |
 |---|---|---|---|---|---|---|
-| 10231026 | Cintya Widhi Astuti | Pengujian fungsional INTERSI-ITK (black box: EP, BVA, DTT, STT, EG) | Proyek | Yuyun Tri Wiranti, Sri Rahayu Natasia | Diterima dengan revisi | Acuan kesesuaian belum dikunci (Panduan ITK vs kebijakan prodi saling beda), sumber hasil yang diharapkan belum jelas, rumus & Tabel 2.6 efektivitas bermasalah, notifikasi/lupa password/uji hak akses belum masuk cakupan, mitra eksternal (syarat Proyek) |
+| 10211003 | Abdul Sukma Pujiansyah | Aplikasi Android SPONTAN (perizinan non-berusaha) DPMPTSP Balikpapan, Flutter + FCM | Proyek | Sri Rahayu Natasia, Vika Fitratunnany Insanittaqwa | Diterima dengan revisi | FCM butuh perubahan backend padahal backend di luar lingkup, kesiapan API belum dibuktikan, tahapan XP/PXP tiga versi, UAT tidak dirancang, lingkup 52 izin vs 4 bulan, dapus tidak sinkron (14 kurang, 8 lebih) (review 25 Nov 2026) |
+| 10231039 | Gabriel Karmen Sanggalangi | SI Festival Erau berbasis web + chatbot RAG (React, FastAPI, LangChain, ChromaDB, Gemini), PXP | Proyek | Nursanti Novi Arisa, Olivia Febrianty Ngabito | Diterima dengan revisi | Rumusan/tujuan 2 (evaluasi jawaban chatbot) tidak punya metode, klaim "bebas halusinasi", masalah dinas tanpa data mitra, parameter RAG belum ada, evaluasi oleh mitra/pengguna, hosting & biaya API, 11 vs 13 prosesi (review 25 Nov 2026) |
+| 10231026 | Cintya Widhi Astuti | Pengujian fungsional INTERSI-ITK (black box: EP, BVA, DTT, STT, EG) | Proyek | Yuyun Tri Wiranti, Sri Rahayu Natasia | Diterima dengan revisi | Acuan kesesuaian belum dikunci (Panduan ITK vs kebijakan prodi saling beda), sumber hasil yang diharapkan belum jelas, rumus & Tabel 2.6 efektivitas bermasalah, notifikasi/lupa password/uji hak akses belum masuk cakupan, mitra eksternal (syarat Proyek) (review 19 Nov 2026) |
 
 ### Sidang TA
 Belum ada.
